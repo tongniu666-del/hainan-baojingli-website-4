@@ -56,7 +56,7 @@ p{font-size:17px;line-height:2;color:#555}
 .form button{background:#111;color:white;border:0;border-radius:14px;padding:16px;letter-spacing:.18em;transition:.3s}
 .form button:hover{transform:scale(1.02);opacity:.92}
 footer{background:#111;color:#aaa;text-align:center;padding:32px;font-size:13px;letter-spacing:.12em}
-.sub-header{background:white;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;padding:22px 7vw}
+.sub-header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;padding:22px 7vw;box-shadow:0 8px 30px rgba(0,0,0,.06);animation:fadeDown .8s ease both}
 .sub-header h1{font-size:28px;margin:0;font-weight:300;letter-spacing:.2em}
 .sub-header p{font-size:12px;letter-spacing:.25em;margin:6px 0 0;color:#777}
 .logo-large{height:90px;object-fit:contain;margin-bottom:30px}
@@ -88,7 +88,13 @@ footer{background:#111;color:#aaa;text-align:center;padding:32px;font-size:13px;
   .two-col,.cards.two,.cards.three{grid-template-columns:1fr}
   .brand-button{display:block}
   .brand-button img{margin-bottom:14px}
-  .sub-header{display:block}
+  .sub-header{display:block;position:fixed}
   .sub-header .back-btn{margin-top:18px}
+  .sub-header + main{padding-top:190px}
   .product-card img{height:240px}
+}
+
+
+.sub-header + main{
+  padding-top:150px;
 }
